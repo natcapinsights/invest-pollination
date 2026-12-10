@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "invest_nci_pollination"
-# dynamic = ["version"]  # TODO Uncomment once we move to git hosting for plugin
-version = "0.1.0"  # TODO Remove once we move to git hosting for plugin
+dynamic = ["version"] 
+# version = "0.1.0"  # NOTE Here if we need to un-dynamic the version
 description = "InVEST plugin of NCI extension of the InVEST Pollination model"
 authors = [
     { name = "Chris Nootenboom", email = "chris.nootenboom@natcapinsights.com" },
@@ -39,7 +39,6 @@ api_version = "v1"
 # but don't have to be). Unlike the project.name, this name should not contain hyphens 
 # or other special characters because it will be used in an import statement.
 package_name = "invest_nci_pollination"
-# QUESTION How do you balance the plugin vs the python package install in terms of naming conventions?
 
 # List of conda dependencies to install into the plugin's conda environment. 
 # Usually this includes python itself and any non-python dependencies
