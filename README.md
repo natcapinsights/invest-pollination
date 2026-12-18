@@ -60,6 +60,10 @@ The following input data are required if the `scenario_analysis` modeling option
 
 Most other intermediate calculation rasters (e.g. relative and convolved crop yield indices, per-species crop yield derivatives) are written to `intermediate_outputs/` and are not part of the primary output set.
 
+## Report
+
+When run through InVEST 3.21 or later, the model also saves an HTML summary of its results and inputs to the workspace as `nci_pollination_report[SUFFIX].html`. To skip it when using the `invest` command line, pass `--no-report`.
+
 ## Methods
 
 [leaving this to fill in from Eric's writeups of the pollinator MV and crop attribution models]

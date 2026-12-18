@@ -17,10 +17,11 @@ readme = "README.md"
 requires-python = ">=3.14"
 license-files = ["LICENSE"]
 dependencies = [
-    "natcap.invest>=3.20.0",
+    "natcap.invest>=3.21.0",
     "pygeoprocessing",
     "gdal",
     "numpy",
+    "pandas",
 ]
 
 [tool.setuptools_scm]
@@ -55,8 +56,9 @@ conda_dependencies = [
   "python==3.14",  
   "gdal",
   "pygeoprocessing",  # install from conda-forge rather than building wheel with pip
-  "natcap.invest>=3.20.0",  # install from conda-forge rather than building wheel with pip
+  "natcap.invest>=3.21.0",  # install from conda-forge rather than building wheel with pip
   "numpy",
+  "pandas",
 ]
 
 [tool.setuptools.package-data]
